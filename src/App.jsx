@@ -9,11 +9,11 @@ const App = () => {
 // Estados para las variables
 const [nombreComunidad, setNombreComunidad] = useState('calle Zigia');
 const [costeInicial, setCosteInicial] = useState(63230);
-const [anios, setAnios] = useState(14);
+const [anios, setAnios] = useState(12);
 const [vecinosOriginales, setVecinosOriginales] = useState(6);
 const [vecinosNuevos, setVecinosNuevos] = useState(1);
 const [mantenimientoAnual, setMantenimientoAnual] = useState(1200);
-const [ipcAcumulado, setIpcAcumulado] = useState(32.6);
+const [ipcAcumulado, setIpcAcumulado] = useState(29);
 const [depreciacion, setDepreciacion] = useState(0);
 const [isGenerating, setIsGenerating] = useState(false);
 

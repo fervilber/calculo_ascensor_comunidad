@@ -1,16 +1,39 @@
-# React + Vite
+# Calculadora de Incorporación al Ascensor - Comunidad de Propietarios
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este proyecto es una herramienta interactiva diseñada para facilitar el cálculo justo y transparente de la cuota que debe abonar un nuevo vecino al incorporarse a una comunidad de ascensor ya existente.
 
-Currently, two official plugins are available:
+## Acceso Directo a la Aplicación
+Puedes usar la aplicación directamente aquí:
+👉 **[https://fervilber.github.io/calculo_ascensor_comunidad/](https://fervilber.github.io/calculo_ascensor_comunidad/)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ¿De qué trata este proyecto?
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Cuando una comunidad de vecinos instala un ascensor y solo una parte de los propietarios asume el coste inicial, la Ley de Propiedad Horizontal (Art. 17.2) permite que otros vecinos se unan posteriormente. El reto suele ser determinar qué importe es el más justo para compensar a quienes adelantaron el capital hace años.
 
-## Expanding the ESLint configuration
+Esta aplicación automatiza esos cálculos basándose en criterios técnicos y legales habituales en España.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Funcionamiento de la Aplicación
+
+La calculadora desglosa el coste en dos grandes bloques:
+
+1.  **Cuota de Instalación Actualizada**: 
+    *   Toma el coste inicial de la obra y lo divide entre el nuevo número total de usuarios.
+    *   Aplica el **IPC acumulado** (inflación) para que el dinero de hace años se traduzca a valor actual, asegurando que los fundadores no pierdan poder adquisitivo.
+2.  **Cuota de Mantenimiento Histórico**:
+    *   Calcula la parte proporcional (1/N) de todos los gastos de mantenimiento, luz, inspecciones y reparaciones que los vecinos originales han estado pagando durante los años de uso.
+
+### Características Principales:
+*   **Ajuste Dinámico**: Permite cambiar el coste inicial, años de uso, número de vecinos, mantenimiento anual e IPC.
+*   **Informe Profesional**: Genera un documento PDF detallado y compacto (en una sola cara A4) listo para imprimir y presentar en una junta de propietarios.
+*   **Transparencia Total**: Muestra cuánto debe recibir cada vecino fundador para que, al final del proceso, todos hayan aportado exactamente lo mismo por el servicio.
+
+## Tecnologías Utilizadas
+*   **React + Vite**: Para una interfaz rápida y reactiva.
+*   **Tailwind CSS v4**: Diseño limpio, moderno y adaptable.
+*   **Lucide React**: Iconografía profesional.
+*   **html2pdf.js**: Generación de informes técnicos en PDF desde el navegador.
+
+---
+*Desarrollado con un enfoque en la equidad y la transparencia para comunidades de vecinos.*
