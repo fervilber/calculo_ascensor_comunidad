@@ -24,6 +24,16 @@ La calculadora desglosa el coste en dos grandes bloques:
 2.  **Cuota de Mantenimiento Histórico**:
     *   Calcula la parte proporcional (1/N) de todos los gastos de mantenimiento, luz, inspecciones y reparaciones que los vecinos originales han estado pagando durante los años de uso.
 
+## Base Legal y Metodología
+
+### 1. El marco legal (Art. 17.2 de la LPH)
+La ley establece que los propietarios que no participen inicialmente en la instalación de un ascensor pueden incorporarse posteriormente. Para ello, deben abonar la cuota que les hubiera correspondido, debidamente actualizada aplicando el interés legal del dinero.
+
+No se suele aplicar una "amortización por uso" (depreciación) a favor del que entra tarde. ¿Por qué? Porque el nuevo vecino se beneficia de una infraestructura ya consolidada que ha revalorizado su vivienda desde el primer día, sin haber adelantado el capital hace años.
+
+### 2. Metodología de cálculo propuesta
+Para que el reparto sea equitativo, el nuevo vecino debe pagar una cantidad que permita que, al final del proceso, todos los vecinos hayan pagado exactamente lo mismo (su cuota parte del coste inicial actualizada + su cuota parte del mantenimiento histórico).
+
 ### Características Principales:
 *   **Ajuste Dinámico**: Permite cambiar el coste inicial, años de uso, número de vecinos, mantenimiento anual e IPC.
 *   **Informe Profesional**: Genera un documento PDF detallado y compacto (en una sola cara A4) listo para imprimir y presentar en una junta de propietarios.
